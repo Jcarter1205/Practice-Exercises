@@ -1,0 +1,13 @@
+Bean & Brew Power BI Reflection
+BeanBrew_PBI - Report — Power BI
+1. Why did you clean the data in Power Query instead of editing the Excel file by hand?
+I used Power Query because it made it easier to clean up the data without changing the original Excel file. It also saves each step I made under Applied Steps, so when I refresh the data, Power BI can do the same changes again automatically.
+2. What would have happened if you removed the comp rows instead of replacing comp with 0? Which is more honest, and why?
+If I deleted the comp rows, the total items sold would be lower because those free drinks would not be counted. I think replacing comp with 0 was better because the drinks were still given to customers, even though the store did not make money from them.
+3. Why did the OrderID card first show millions? Why is Count (Distinct) correct instead of Count?
+The card showed millions because Power BI was adding all the OrderID numbers together instead of counting the orders. Count (Distinct) works better because it only counts each order once. Regular Count could count the same order more than once if it had multiple items.
+4. Why did the months sort alphabetically instead of in calendar order? What does Sort by column do?
+The months showed up in alphabetical order because Power BI was treating the month names like regular words. I used Sort by column with MonthNo to put the months in the right order, starting with January and ending with June.
+5. Why did clicking Hot Coffee change the revenue card even though Category and LineTotal are in different tables?
+Clicking Hot Coffee changed the revenue card because the Products and Sales tables are connected through a relationship. This allows Power BI to connect the category to its sales and update the revenue card to show only the sales for Hot Coffee.
+
